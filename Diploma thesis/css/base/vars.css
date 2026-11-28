@@ -1,0 +1,25 @@
+:root {
+	/* font-family */
+	--font-family: "Montserrat", sans-serif;
+	--second-family: "Integral CF", sans-serif;
+
+	/* colors */
+	--main-color: #fff;
+	--accent-color: #000;
+	--hero-bg-color: #f2f0f1;
+	--card-color: #f0eeed;
+	--style-bg-color: #f0f0f0;
+
+	/* container */
+	--container-width: 1440px;
+	--container-padding: 100px;
+
+	/* transitions */
+	--transition-time: 0.4s;
+
+	/* layers */
+	--layer-negative: -1;
+	--layer-1: 1;
+	--layer-2: 2;
+	--layer-3: 3;
+}

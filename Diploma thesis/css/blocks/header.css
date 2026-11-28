@@ -1,0 +1,138 @@
+.header__promo {
+	background-color: var(--accent-color);
+	color: var(--main-color);
+	/* top 9px, right/left 0px, bottom 10px */
+	padding: 9px 0 10px;
+}
+
+.header__promo-container {
+	position: relative;
+	display: flex;
+	width: auto;
+	justify-content: center;
+	align-items: center;
+	height: 38px;
+}
+
+.header__promo-text {
+	margin: 0;
+	font-size: 14px;
+	text-align: center;
+}
+
+.header__promo-link {
+	font-weight: 500;
+	text-decoration: underline;
+	text-decoration-skip-ink: none;
+	color: var(--main-color);
+}
+
+.header__promo-cross {
+	position: absolute;
+	right: 104px;
+	top: 50%;
+	transform: translateY(-50%);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+}
+
+.header__container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	/* gap 38px выставил так, вместо 40px, тк шрифт тот не подходит и из-за этого фраза "Новые поступления друг под друга сьезжала. */
+	gap: 38px;
+	padding-block: 24px;
+}
+
+.header__logo {
+	display: inline-flex;
+	align-items: center;
+	line-height: 1;
+}
+
+.header__title {
+	display: flex;
+	text-transform: uppercase;
+	color: var(--accent-color);
+	font-family: var(--second-family);
+	font-weight: 700;
+	font-size: 32px;
+	transform: translateY(-4px);
+}
+
+.header__nav {
+	display: flex;
+	align-items: center;
+}
+
+.header__list {
+	display: flex;
+	gap: 20px;
+}
+
+.header__list-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 16px;
+	color: var(--accent-color);
+}
+
+.header__list-link:nth-child(1) {
+	gap: 6px;
+}
+
+.hero__list-link-icon {
+	stroke: currentColor;
+}
+
+.header__list-link-arrow {
+	position: relative;
+	top: 1.5px;
+}
+
+.header__search {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.header__search-container {
+	position: relative;
+	display: inline-block;
+}
+
+.header__search-svg {
+	position: absolute;
+	left: 18px;
+	top: 50%;
+	transform: translateY(-50%);
+	pointer-events: none; /* Чтобы клик по иконке активировал поле ввода */
+}
+
+.header__search-label {
+	border-radius: none;
+}
+
+.header__search-input {
+	border-radius: 62px;
+	border: none;
+	padding: 12px 16px;
+	padding-left: 50px;
+	/* min-width 375px, max-width 1300px */
+	width: clamp(200px, -40.24rem + 85.06vw, 462px);
+	height: 48px;
+	background-color: var(--style-bg-color);
+}
+
+.header__button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 14px;
+}
