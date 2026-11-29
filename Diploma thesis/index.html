@@ -4,32 +4,48 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="stylesheet" href="./css/index.css" />
+		<link
+			rel="shortcut icon"
+			href="./icons/shop-favicon-48x48.svg"
+			type="image/x-icon"
+		/>
 		<title>Shop.co</title>
 	</head>
 	<body class="page__body">
 		<header class="header">
-			<div class="container header__promo header__promo-container">
-				<p class="header__promo-text">
-					Зарегистрируйтесь и получите скидку 20% на первую покупку.
-					<a class="header__promo-link" href="#">Зарегистрироваться сейчас</a>
-				</p>
-				<svg
-					class="header__promo-cross"
-					width="14"
-					height="14"
-					type="button"
-					aria-label="Закрыть"
-				>
-					<use
-						class="header__promo-cross-svg"
-						href="./icons/header-sprite.svg#cross"
-					></use>
-				</svg>
+			<div class="header__promo promo">
+				<div class="container promo__container">
+					<p class="promo__text">
+						Зарегестрируйтесь и получите скидку 20% на первую покупку.
+					</p>
+					<a class="promo__link" href="#">Зарегестрироваться сейчас</a>
+					<svg
+						class="promo__cross"
+						width="14"
+						height="14"
+						type="button"
+						aria-label="Закрыть"
+					>
+						<use
+							class="promo__cross-svg"
+							href="./icons/header-sprite.svg#cross"
+						></use>
+					</svg>
+				</div>
 			</div>
 			<div class="container header__container">
-				<a class="header__logo" href="/">
-					<h1 class="header__title">shop.co</h1>
-				</a>
+				<div class="header__block">
+					<button class="header__burger burger" aria-label="Открыть меню">
+						<svg width="24" height="24">
+							<use
+								class="burger__icon-menu"
+								href="./icons/header-sprite.svg#burger__icon-menu"
+							></use>
+						</svg>
+					</button>
+					<a class="header__logo" href="/">shop.co</a>
+				</div>
+
 				<nav class="header__nav">
 					<ul class="header__list">
 						<li class="header__list-item">
@@ -37,7 +53,7 @@
 								>Магазин
 								<svg class="header__list-link-arrow" width="12" height="7">
 									<use
-										class="hero__list-link-icon"
+										class="header__list-link-arrow"
 										href="./icons/header-sprite.svg#arrow-down"
 									></use>
 								</svg>
@@ -54,39 +70,51 @@
 						</li>
 					</ul>
 				</nav>
-
 				<form
 					class="header__search"
 					role="search"
 					action="/search"
 					method="get"
 				>
-					<div class="header__search-container">
-						<svg class="header__search-svg" width="21" height="21">
-							<use href="./icons/header-sprite.svg#search"></use>
-						</svg>
-						<label
-							class="header__search-label"
-							for="site-search"
-							class="visually-hidden"
-						></label>
-						<input
-							class="header__search-input"
-							type="search"
-							id="site-search"
-							name="q"
-							placeholder="Искать товары..."
-						/>
-					</div>
+					<svg class="header__search-svg" width="24" height="24">
+						<use
+							href="./icons/header-sprite.svg#search"
+							fill-opacity="0.4"
+						></use>
+					</svg>
+					<label
+						class="header__search-label"
+						for="site-search"
+						class="visually-hidden"
+					></label>
+					<input
+						class="header__search-input"
+						type="search"
+						id="site-search"
+						name="q"
+						placeholder="Искать товары..."
+					/>
 				</form>
 				<div class="header__button">
-					<a class="header__button-link--1" href="#">
-						<svg class="header__button-cart" width="22" height="20">
+					<button
+						class="header__button-action"
+						type="button"
+						aria-label="Открыть поиск"
+					>
+						<svg class="header__search-svg--mob" width="24" height="24">
+							<use
+								href="./icons/header-sprite.svg#search"
+								fill-opacity="1"
+							></use>
+						</svg>
+					</button>
+					<a class="header__button-action" href="#" aria-label="Корзина">
+						<svg class="header__button-cart" width="24" height="24">
 							<use href="./icons/header-sprite.svg#cart"></use>
 						</svg>
 					</a>
-					<a class="header__button-link--2" href="#">
-						<svg class="header__button-account" width="20" height="20">
+					<a class="header__button-action" href="#" aria-label="Личный кабинет">
+						<svg class="header__button-account" width="24" height="24">
 							<use href="./icons/header-sprite.svg#account"></use>
 						</svg>
 					</a>

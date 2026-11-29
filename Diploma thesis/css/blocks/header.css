@@ -1,11 +1,9 @@
-.header__promo {
-	background-color: var(--accent-color);
-	color: var(--main-color);
-	/* top 9px, right/left 0px, bottom 10px */
+.promo {
+	background: var(--accent-color);
 	padding: 9px 0 10px;
 }
 
-.header__promo-container {
+.promo__container {
 	position: relative;
 	display: flex;
 	width: auto;
@@ -14,22 +12,31 @@
 	height: 38px;
 }
 
-.header__promo-text {
-	margin: 0;
-	font-size: 14px;
-	text-align: center;
+@media (width > 768px) {
+	.promo__text {
+		font-size: 14px;
+		color: var(--main-color);
+	}
 }
 
-.header__promo-link {
+@media (width <= 768px) {
+	.promo__text {
+		display: none;
+	}
+}
+
+.promo__link {
+	margin-left: 4px;
 	font-weight: 500;
 	text-decoration: underline;
 	text-decoration-skip-ink: none;
 	color: var(--main-color);
 }
 
-.header__promo-cross {
+.promo__cross {
 	position: absolute;
-	right: 104px;
+	/* min-width 900px, max-width 1440px */
+	right: clamp(10px, -9.167rem + 17.41vw, 104px);
 	top: 50%;
 	transform: translateY(-50%);
 	display: flex;
@@ -40,69 +47,67 @@
 
 .header__container {
 	display: flex;
+	margin-block: 24px;
+	height: 48px;
+	align-items: center;
+	justify-content: space-between;
+	/* min-width 850px, max-width 1440px */
+	gap: clamp(16px, -1.161rem + 4.07vw, 40px);
+}
+
+@media (width < 850px) and (width > 550px) {
+	.header__container {
+		justify-content: space-evenly;
+	}
+}
+
+.header__block {
+	display: flex;
 	justify-content: center;
 	align-items: center;
-	/* gap 38px выставил так, вместо 40px, тк шрифт тот не подходит и из-за этого фраза "Новые поступления друг под друга сьезжала. */
-	gap: 38px;
-	padding-block: 24px;
+	gap: 16px;
 }
 
 .header__logo {
-	display: inline-flex;
-	align-items: center;
-	line-height: 1;
-}
-
-.header__title {
-	display: flex;
-	text-transform: uppercase;
-	color: var(--accent-color);
 	font-family: var(--second-family);
 	font-weight: 700;
-	font-size: 32px;
+	/* min-width 390, max-width 1440px */
+	font-size: clamp(25px, 1.4rem + 0.67vw, 32px);
+	color: var(--accent-color);
 	transform: translateY(-4px);
 }
 
 .header__nav {
-	display: flex;
-	align-items: center;
+	margin-block: 13px;
+}
+
+@media (width < 850px) {
+	.header__nav {
+		display: none;
+	}
 }
 
 .header__list {
 	display: flex;
-	gap: 20px;
+	align-items: center;
+	/* min-width 850px, max-width 1440px */
+	gap: clamp(8px, -0.941rem + 2.71vw, 24px);
 }
 
 .header__list-link {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	font-family: var(--font-family);
-	font-weight: 400;
-	font-size: 16px;
+	/* font-size 14 px потому что шрифт Montserrat больше сам по себе, сравнивал размеры с макетом */
+	font-size: 14px;
 	color: var(--accent-color);
 }
 
-.header__list-link:nth-child(1) {
-	gap: 6px;
-}
-
-.hero__list-link-icon {
-	stroke: currentColor;
-}
-
 .header__list-link-arrow {
-	position: relative;
-	top: 1.5px;
+	margin-left: 4px;
 }
 
 .header__search {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-}
-
-.header__search-container {
 	position: relative;
 	display: inline-block;
 }
@@ -124,15 +129,55 @@
 	border: none;
 	padding: 12px 16px;
 	padding-left: 50px;
-	/* min-width 375px, max-width 1300px */
-	width: clamp(200px, -40.24rem + 85.06vw, 462px);
+	/* min-width 992px, max-width 1440px */
+	width: clamp(212px, -21.348rem + 55.8vw, 462px);
 	height: 48px;
 	background-color: var(--style-bg-color);
+}
+
+@media (width < 850px) and (width > 768px) {
+	.header__search-input {
+		width: 462px;
+	}
+}
+
+@media (width <= 768px) {
+	.header__search-input {
+		/* min-width 576px, max-width 768px */
+		width: clamp(212px, -33.625rem + 130.21vw, 462px);
+	}
 }
 
 .header__button {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	gap: 14px;
+	/* min-width 850px, max-width 1440px */
+	gap: clamp(8px, -0.04rem + 1.02vw, 14px);
+	margin-block: 12px;
 }
+
+@media (width <= 550px) {
+	.header__button {
+		gap: 12px;
+	}
+}
+
+.header__button-action {
+	height: 24px;
+}
+
+.header__search-svg--mob {
+	display: none;
+}
+
+@media (width <= 550px) {
+	.header__search {
+		display: none;
+	}
+
+	.header__search-svg--mob {
+		display: block;
+	}
+}
+/* 850px */

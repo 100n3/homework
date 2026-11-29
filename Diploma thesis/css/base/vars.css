@@ -9,10 +9,11 @@
 	--hero-bg-color: #f2f0f1;
 	--card-color: #f0eeed;
 	--style-bg-color: #f0f0f0;
+	--crossed-color: #00000066;
 
 	/* container */
-	--container-width: 1440px;
-	--container-padding: 100px;
+	--container-width: 1240px;
+	--container-padding: 16px;
 
 	/* transitions */
 	--transition-time: 0.4s;
