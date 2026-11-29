@@ -167,7 +167,7 @@
 	height: 24px;
 }
 
-.header__search-svg--mob {
+.header__button-action:nth-child(1) {
 	display: none;
 }
 
@@ -176,7 +176,7 @@
 		display: none;
 	}
 
-	.header__search-svg--mob {
+	.header__button-action:nth-child(1) {
 		display: block;
 	}
 }
