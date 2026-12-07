@@ -3,12 +3,19 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap"
+			rel="stylesheet"
+		/>
 		<link rel="stylesheet" href="./css/index.css" />
 		<link
 			rel="shortcut icon"
 			href="./icons/shop-favicon-48x48.svg"
 			type="image/x-icon"
 		/>
+
 		<title>Shop.co</title>
 	</head>
 	<body class="page__body">
@@ -63,7 +70,9 @@
 							<a class="header__list-link" href="#">Скидки</a>
 						</li>
 						<li class="header__list-item">
-							<a class="header__list-link" href="#">Новые поступления</a>
+							<a class="header__list-link" href="#arrivals"
+								>Новые поступления</a
+							>
 						</li>
 						<li class="header__list-item">
 							<a class="header__list-link" href="#">Бренды</a>
@@ -121,5 +130,428 @@
 				</div>
 			</div>
 		</header>
+		<main class="main">
+			<section class="hero">
+				<div class="container hero__container">
+					<header class="hero__header">
+						<h1 class="hero__title">НАЙДИ ОДЕЖДУ КОТОРАЯ ВЫРАЗИТ ТВОЙ СТИЛЬ</h1>
+						<p class="hero__text">
+							Просмотрите наш набор тщательно сделанной одежды, созданный чтобы
+							подчеркнуть ваш индивидуальный стиль.
+						</p>
+						<button class="hero__button">
+							<span class="hero__button-text">Купить сейчас</span>
+						</button>
+						<ul class="hero__stats stats">
+							<li class="stats__item">
+								<span class="stats__value">200+</span>
+								<span class="stats__label">Всемирных брендов</span>
+							</li>
+							<li class="stats__item">
+								<span class="stats__value">2,000+</span>
+								<span class="stats__label">Качественных товаров</span>
+							</li>
+							<li class="stats__item">
+								<span class="stats__value">30,000+</span>
+								<span class="stats__label">Счастливых клиентов</span>
+							</li>
+						</ul>
+					</header>
+				</div>
+				<div class="hero__img-wrapper">
+					<picture>
+						<source srcset="./images/hero-persons.webp" type="image/webp" />
+						<img
+							class="hero__img"
+							src="./images/hero-persons.jpg"
+							width="1440"
+							height="663"
+							alt="Мужчина и женщина в стильной одежде, на них одеты черные джинсовые куртки и белые худи, так же на них очки-авиаторы"
+						/>
+					</picture>
+					<svg class="hero__cart hero__cart--big" width="104" height="104">
+						<use href="./icons/hero-sprite.svg#star--big"></use>
+					</svg>
+					<svg class="hero__cart hero__cart--small" width="56" height="56">
+						<use href="./icons/hero-sprite.svg#star--small"></use>
+					</svg>
+				</div>
+			</section>
+			<section class="brand">
+				<div class="container brand__container">
+					<ul class="brand__list">
+						<li class="brand__list-item">
+							<svg
+								class="brand__cart brand__cart--versace"
+								width="167"
+								height="34"
+							>
+								<use href="./icons/brand-bar-sprite.svg#versace-icon"></use>
+							</svg>
+						</li>
+						<li class="brand__list-item">
+							<svg class="brand__cart brand__cart--zara" width="91" height="38">
+								<use href="./icons/brand-bar-sprite.svg#zara-icon"></use>
+							</svg>
+						</li>
+						<li class="brand__list-item">
+							<svg
+								class="brand__cart brand__cart--gucci"
+								width="156"
+								height="36"
+							>
+								<use href="./icons/brand-bar-sprite.svg#gucci-icon"></use>
+							</svg>
+						</li>
+						<li class="brand__list-item">
+							<svg
+								class="brand__cart brand__cart--prada"
+								width="194"
+								height="32"
+							>
+								<use href="./icons/brand-bar-sprite.svg#prada-icon"></use>
+							</svg>
+						</li>
+						<li class="brand__list-item">
+							<svg
+								class="brand__cart brand__cart--calvin"
+								width="207"
+								height="34"
+							>
+								<use
+									href="./icons/brand-bar-sprite.svg#calvin-klein-icon"
+								></use>
+							</svg>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section id="arrivals" class="arrivals">
+				<div class="container arrivals__container">
+					<h2 class="title arrivals__title">новые поступления</h2>
+					<ul class="arrivals__list">
+						<li class="arrivals__list-item">
+							<a class="arrivals__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/cloth-img--1.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/cloth-img--1.jpg"
+										alt="Черная футболка с белой надписью на груди"
+									/>
+								</picture>
+								<h3 class="card__name">Футболка с лентой</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg width="9" height="17">
+											<use href="./icons/stars.svg#star-half"></use>
+										</svg>
+									</div>
+									<span class="rating__text">4.5/<span>5</span></span>
+								</div>
+								<span class="card__price">₽5000</span>
+							</a>
+						</li>
+						<li class="arrivals__list-item">
+							<a class="arrivals__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/cloth-img--2.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/cloth-img--2.jpg"
+										alt="Джинсы темно-синего цвета с слегка серыми коленями"
+									/>
+								</picture>
+								<h3 class="card__name">Узкие джинсы</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg width="9" height="17">
+											<use href="./icons/stars.svg#star-half"></use>
+										</svg>
+									</div>
+									<span class="rating__text">3.5/<span>5</span></span>
+								</div>
+								<div class="card__price-cont">
+									<span class="card__price">₽5000</span>
+									<span class="card__price-prev">₽6000</span>
+									<span class="card__price-percent">-20%</span>
+								</div>
+							</a>
+						</li>
+						<li class="arrivals__list-item">
+							<a class="arrivals__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/cloth-img--3.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/cloth-img--3.jpg"
+										alt="Рубашка в синюю клетку с красными и белами полосами"
+									/>
+								</picture>
+								<h3 class="card__name">Футболка с лентой</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg width="9" height="17">
+											<use href="./icons/stars.svg#star-half"></use>
+										</svg>
+									</div>
+									<span class="rating__text">4.5/<span>5</span></span>
+								</div>
+								<span class="card__price">₽7000</span>
+							</a>
+						</li>
+						<li class="arrivals__list-item">
+							<a class="arrivals__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/cloth-img--4.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/cloth-img--4.jpg"
+										alt="Оранжевая футболка с черными рукавами, цвет которых идет до черного воротника, на оранжевой части идут черные полосы сверху вниз"
+									/>
+								</picture>
+								<h3 class="card__name">Футболка с полосами</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg width="9" height="17">
+											<use href="./icons/stars.svg#star-half"></use>
+										</svg>
+									</div>
+									<span class="rating__text">4.5/<span>5</span></span>
+								</div>
+								<div class="card__price-cont">
+									<span class="card__price">₽6000</span>
+									<span class="card__price-prev">₽8000</span>
+									<span class="card__price-percent">-30%</span>
+								</div>
+							</a>
+						</li>
+					</ul>
+					<button class="arrivals__button">Посмотреть всё</button>
+				</div>
+			</section>
+			<section class="sellers">
+				<div class="container sellers__container">
+					<h2 class="title sellers__title">ЛИДЕРЫ ПРОДАЖ</h2>
+					<ul class="sellers__list">
+						<li class="sellers__list-item">
+							<a class="sellers__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/new-cloth-img--1.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/new-cloth-img--1.jpg"
+										alt="Зеленая рубашка с черными полосами сверху вниз"
+									/>
+								</picture>
+								<h3 class="card__name">Рубашка в полоску</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+									</div>
+									<span class="rating__text">5.0/<span>5</span></span>
+								</div>
+								<div class="card__price-cont">
+									<span class="card__price">₽5000</span>
+									<span class="card__price-prev">₽6000</span>
+									<span class="card__price-percent">-20%</span>
+								</div>
+							</a>
+						</li>
+						<li class="sellers__list-item">
+							<a class="sellers__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/new-cloth-img--2.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/new-cloth-img--2.jpg"
+										alt="Оранжевая футболка с небесной надписью Courage на груди"
+									/>
+								</picture>
+								<h3 class="card__name">Футболка «Courage»</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+									</div>
+									<span class="rating__text">4.0/<span>5</span></span>
+								</div>
+								<span class="card__price">₽5000</span>
+							</a>
+						</li>
+						<li class="sellers__list-item">
+							<a class="sellers__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/new-cloth-img--3.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/new-cloth-img--3.jpg"
+										alt="Джинсовые шорты с потертостями на коленях"
+									/>
+								</picture>
+								<h3 class="card__name">Свободные бермуды</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+									</div>
+									<span class="rating__text">3.0/<span>5</span></span>
+								</div>
+								<span class="card__price">₽4000</span>
+							</a>
+						</li>
+						<li class="sellers__list-item">
+							<a class="sellers__card card" href="#">
+								<picture>
+									<source
+										srcset="./images/new-cloth-img--4.webp"
+										type="image/webp"
+									/>
+									<img
+										class="card__img"
+										loading="lazy"
+										src="./images/new-cloth-img--4.jpg"
+										alt="Черные джинсы узкие с потертостями на коленях"
+									/>
+								</picture>
+								<h3 class="card__name">Потертые узкие джинсы</h3>
+								<div class="card__rating rating">
+									<div class="rating__stars">
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg class="rating__stars-svg" width="18" height="17">
+											<use href="./icons/stars.svg#star-full"></use>
+										</svg>
+										<svg width="9" height="17">
+											<use href="./icons/stars.svg#star-half"></use>
+										</svg>
+									</div>
+									<span class="rating__text">4.5/<span>5</span></span>
+								</div>
+								<span class="card__price">₽7000</span>
+							</a>
+						</li>
+					</ul>
+					<button class="sellers__button">Посмотреть всё</button>
+				</div>
+			</section>
+			<!-- <section class="style">
+				<div class="container style__container">
+					<h2 class="title style__title">ВЫБЕРИ СВОЙ СТИЛЬ</h2>
+					.
+				</div>
+			</section> -->
+		</main>
 	</body>
 </html>

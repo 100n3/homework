@@ -61,6 +61,12 @@
 	}
 }
 
+@media (width <=768px) {
+	.header__container {
+		margin: 20px 16px;
+	}
+}
+
 .header__block {
 	display: flex;
 	justify-content: center;

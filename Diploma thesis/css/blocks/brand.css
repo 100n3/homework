@@ -1,0 +1,79 @@
+.brand__container {
+	background-color: var(--accent-color);
+	width: auto;
+	height: 122px;
+	display: flex;
+}
+
+@media (width <= 1200px) {
+	.brand__container {
+		height: 146px;
+		justify-content: center;
+	}
+}
+
+.brand__list {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 106px;
+	margin: 0 auto;
+}
+
+@media (width <= 1250px) {
+	.brand__list {
+		gap: 92px;
+	}
+}
+
+@media (width <= 1200px) {
+	.brand__list {
+		margin: 40px 16px;
+		justify-content: center;
+		flex-wrap: wrap;
+		/* min-width 390px, max-width 1200px */
+		gap: 20px clamp(32px, 0.556rem + 5.93vw, 80px);
+	}
+}
+
+.brand__cart {
+	color: var(--main-color);
+	fill: currentColor;
+}
+
+@media (width <= 1200px) {
+	.brand__cart--versace {
+		/* min-width 390px, max-width 1200px */
+		width: clamp(117px, 5.808rem + 6.17vw, 167px);
+		/* min-width 390px, max-width 1200px */
+		height: clamp(24px, 1.199rem + 1.23vw, 34px);
+	}
+
+	.brand__cart--zara {
+		/* min-width 390px, max-width 1200px */
+		width: clamp(64px, 3.188rem + 3.33vw, 91px);
+		/* min-width 390px, max-width 1200px */
+		height: clamp(27px, 1.356rem + 1.36vw, 38px);
+	}
+
+	.brand__cart--gucci {
+		/* min-width 390px, max-width 1200px */
+		width: clamp(110px, 5.491rem + 5.68vw, 156px);
+		/* min-width 390px, max-width 1200px */
+		height: clamp(26px, 1.324rem + 1.23vw, 36px);
+	}
+
+	.brand__cart--prada {
+		/* min-width 390px, max-width 1200px */
+		width: clamp(127px, 5.921rem + 8.27vw, 194px);
+		/* min-width 390px, max-width 1200px */
+		height: clamp(21px, 0.981rem + 1.36vw, 32px);
+	}
+
+	.brand__cart--calvin {
+		/* min-width 390px, max-width 1200px */
+		width: clamp(135px, 6.271rem + 8.89vw, 207px);
+		/* min-width 390px, max-width 1200px */
+		height: clamp(26px, 1.384rem + 0.99vw, 34px);
+	}
+}

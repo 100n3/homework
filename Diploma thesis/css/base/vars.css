@@ -1,7 +1,7 @@
 :root {
 	/* font-family */
 	--font-family: "Montserrat", sans-serif;
-	--second-family: "Integral CF", sans-serif;
+	--second-family: "Integral CF", "Inter", sans-serif;
 
 	/* colors */
 	--main-color: #fff;

@@ -2,6 +2,7 @@
 	font-family: Montserrat, sans-serif;
 	font-weight: 400;
 	color: var(--accent-color);
+	scroll-behavior: smooth;
 }
 
 .page__body {
@@ -18,4 +19,148 @@ a:focus-visible,
 button:focus-visible {
 	outline: 1px solid var(--accent-color);
 	outline-offset: 2px;
+}
+
+.title {
+	font-family: var(--second-family);
+	font-weight: 900;
+	font-size: 48px;
+	text-align: center;
+	text-transform: uppercase;
+	color: var(--accent-color);
+}
+
+@media (width <= 650px) {
+	.title {
+		font-size: 28px;
+	}
+}
+
+.rating {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 13px;
+	margin-block: 8px;
+}
+
+@media (width <= 768px) {
+	.rating {
+		gap: 11px;
+		margin-top: 5px;
+		margin-bottom: 4px;
+	}
+}
+
+.rating__stars {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+}
+
+@media (width <= 768px) {
+	.rating__stars {
+		gap: 4px;
+	}
+}
+
+@media (width <= 768px) {
+	.rating__stars-svg {
+		width: 15px;
+		height: 14px;
+	}
+}
+
+.rating__text {
+	position: relative;
+	top: 1px;
+	font-weight: 400;
+	font-size: 14px;
+	color: var(--accent-color);
+}
+
+@media (width <= 768px) {
+	.rating__text {
+		font-size: 12px;
+	}
+}
+
+.rating__text span {
+	color: var(--crossed-color); /* Серый цвет для цифры 5 */
+}
+
+.card__name {
+	font-family: var(--font-family);
+	font-weight: 700;
+	font-size: 20px;
+	margin-top: 16px;
+	color: var(--accent-color);
+}
+
+@media (width <= 650px) {
+	.card__name {
+		margin-top: 11px;
+		font-size: 15px;
+	}
+}
+
+.card__price-cont {
+	display: flex;
+	gap: 10px;
+}
+
+@media (width <= 650px) {
+	.card__price-cont {
+		gap: 5px;
+	}
+}
+
+.card__price {
+	font-family: var(--font-family);
+	font-weight: 700;
+	font-size: 24px;
+	color: var(--accent-color);
+}
+
+@media (width <= 650px) {
+	.card__price {
+		font-size: 16px;
+	}
+}
+
+.card__price-prev {
+	font-family: var(--font-family);
+	font-weight: 700;
+	font-size: 24px;
+	text-decoration: line-through;
+	color: rgba(0, 0, 0, 0.4);
+}
+
+@media (width <= 650px) {
+	.card__price-prev {
+		font-size: 16px;
+	}
+}
+
+.card__price-percent {
+	font-weight: 500;
+	font-size: 12px;
+	color: #f33;
+	border-radius: 62px;
+	padding: 6px 14px;
+	width: 58px;
+	height: 28px;
+	background: rgba(255, 51, 51, 0.1);
+}
+
+@media (width <= 650px) {
+	.card__price-percent {
+		font-weight: 500;
+		font-size: 10px;
+		color: #f33;
+		border-radius: 62px;
+		padding: 4.5px 8px;
+		width: 40px;
+		height: 20px;
+	}
 }

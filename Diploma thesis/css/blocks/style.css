@@ -1,0 +1,10 @@
+.style__container {
+	border-radius: 40px;
+	width: 1240px;
+	height: 866px;
+	background: var(--style-bg-color);
+}
+
+.style__title {
+	padding: 70px 0 64px;
+}

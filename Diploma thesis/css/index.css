@@ -7,3 +7,8 @@
 /* blocks */
 @import "./blocks/header.css";
 @import "./blocks/burger.css";
+@import "./blocks/hero.css";
+@import "./blocks/brand.css";
+@import "./blocks/arrivals.css";
+@import "./blocks/sellers.css";
+@import "./blocks/style.css";
