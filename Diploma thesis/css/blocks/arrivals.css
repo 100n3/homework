@@ -58,23 +58,12 @@
 }
 
 .arrivals__button {
-	border: 1px solid rgba(0, 0, 0, 0.1);
-	border-radius: 62px;
-	padding: 16px 38px;
-	width: 218px;
-	height: 52px;
-	font-family: var(--font-family);
-	font-weight: 500;
-	font-size: 16px;
-	color: var(--accent-color);
 	margin: 36px 0 64px;
 }
 
 @media (width <= 650px) {
 	.arrivals__button {
 		padding: 14px 38px;
-		/* min-width 390px, max-width 650px */
-		width: clamp(358px, 10rem + 50.77vw, 490px);
 		height: 46px;
 		font-size: 14px;
 		margin: 27px 0 40px;

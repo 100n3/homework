@@ -1,10 +1,142 @@
 .style__container {
 	border-radius: 40px;
-	width: 1240px;
-	height: 866px;
+	max-width: 1240px;
+	width: 100%;
+	margin-bottom: 80px;
 	background: var(--style-bg-color);
 }
 
+@media (width <= 992px) {
+	.style__container {
+		/* min-width 390px, max-width 992px */
+		border-radius: clamp(20px, 0.44rem + 3.32vw, 40px);
+	}
+}
+
 .style__title {
-	padding: 70px 0 64px;
+	padding-top: 70px;
+}
+
+@media (width <= 500px) {
+	.style__title {
+		max-width: 310px;
+		margin-inline: auto;
+		text-align: center;
+		padding: 40px 56px 0;
+		line-height: 120%;
+	}
+}
+
+.style__list {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap: 20px;
+	padding: 64px 64px 76px;
+	list-style: none;
+}
+
+@media (width <= 1200px) {
+	.style__list {
+		padding: 28px 24px;
+		gap: 16px;
+	}
+}
+
+@media (width <= 768px) {
+	.style__list {
+		grid-template-columns: 1fr;
+	}
+}
+
+.style__item {
+	position: relative;
+	display: block;
+	height: 289px;
+	padding: 25px 36px;
+	border-radius: 20px;
+	background-color: var(--main-color);
+	overflow: hidden;
+	text-decoration: none;
+	color: inherit;
+}
+
+.style__item:nth-child(1),
+.style__item:nth-child(4) {
+	grid-column: span 5;
+}
+
+.style__item:nth-child(2),
+.style__item:nth-child(3) {
+	grid-column: span 7;
+}
+
+@media (width <= 992px) {
+	.style__item:nth-child(n) {
+		grid-column: span auto;
+	}
+}
+
+@media (width <= 768px) {
+	.style__item:nth-child(n) {
+		grid-column: auto;
+	}
+}
+
+@media (width <= 768px) {
+	.style__item {
+		/* min-width 390px, max-width 768px */
+		height: clamp(190px, 5.491rem + 26.19vw, 289px);
+		padding: 16px 24px;
+	}
+}
+
+.style__item-title {
+	position: relative;
+	z-index: var(--layer-2);
+	margin: 0;
+	/* min-width 1000px, max-width 1200px */
+	font-size: clamp(24px, -2.25rem + 6vw, 36px);
+	font-weight: 700;
+	color: var(--accent-color);
+}
+
+@media (width <= 500px) {
+	.style__item-title {
+		/* min-width 390px, max-width 500px */
+		font-size: clamp(18px, -0.205rem + 5.45vw, 24px);
+	}
+}
+
+.style__card {
+	position: absolute;
+	top: 0;
+	right: 0;
+	z-index: var(--layer-1);
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: right center;
+	transition: transform var(--transition-time) ease;
+}
+
+@media (width <= 992px) {
+	.style__card {
+		object-position: 60% center;
+	}
+}
+
+@media (width <= 768px) {
+	.style__card {
+		filter: blur(2px);
+	}
+}
+
+@media (width <= 440px) {
+	.style__card {
+		filter: blur(4px);
+	}
+}
+
+.style__item-link:hover .style__card {
+	transform: scale(1.03);
 }

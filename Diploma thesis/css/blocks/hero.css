@@ -69,15 +69,11 @@
 }
 
 .hero__button {
-	border-radius: 62px;
-	padding: 16px 50px;
 	margin: 32px 0 48px;
-	width: 210px;
-	height: 52px;
 	background: var(--accent-color);
 }
 
-@media (width <= 1200px) {
+@media (width <= 1200px) and (width > 768px) {
 	.hero__button {
 		width: 551px;
 	}
@@ -85,16 +81,11 @@
 
 @media (width <= 768px) {
 	.hero__button {
-		/* min-width 390px, max-width 768px */
-		width: clamp(358px, 9.93rem + 51.06vw, 551px);
 		margin: 23px 0 20px;
 	}
 }
 
 .hero__button-text {
-	font-family: var(--font-family);
-	font-weight: 500;
-	font-size: 14px;
 	color: var(--main-color);
 }
 
