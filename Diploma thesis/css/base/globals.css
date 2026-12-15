@@ -224,6 +224,27 @@ button:focus-visible {
 		color var(--transition-time) ease;
 }
 
-.button:hover .button__text {
-	font-size: 17px;
+@media (width <= 768px) {
+	.button__text {
+		font-size: 14px;
+	}
+}
+
+@media (any-hover: hover) {
+	.button:hover .button__text {
+		font-size: 17px;
+	}
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	border: 0;
+	padding: 0;
+	white-space: nowrap;
+	clip-path: inset(100%);
+	clip: rect(0 0 0 0);
+	overflow: hidden;
 }
