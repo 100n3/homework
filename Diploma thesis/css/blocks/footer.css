@@ -73,6 +73,28 @@
 	gap: 12px;
 }
 
+.footer__brand-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background-color: var(--main-color);
+	border: 1px solid rgba(0, 0, 0, 0.2);
+	color: var(--accent-color);
+	transition:
+		background-color var(--transition-time) ease,
+		color var(--transition-time) ease,
+		border-color var(--transition-time) ease;
+}
+
+.footer__brand-link:hover {
+	background-color: var(--accent-color);
+	border-color: var(--accent-color);
+	color: var(--main-color);
+}
+
 .footer__nav {
 	display: flex;
 	justify-content: space-between;
