@@ -71,6 +71,19 @@
 .hero__button {
 	margin: 32px 0 48px;
 	background: var(--accent-color);
+	color: var(--main-color);
+	transition:
+		background-color var(--transition-time),
+		color var(--transition-time),
+		border var(--transition-time);
+}
+
+@media (any-hover: hover) {
+	.hero__button:hover {
+		background-color: var(--main-color);
+		color: var(--accent-color);
+		border: 1px solid var(--accent-color);
+	}
 }
 
 @media (width <= 1200px) and (width > 768px) {
@@ -83,10 +96,6 @@
 	.hero__button {
 		margin: 23px 0 20px;
 	}
-}
-
-.hero__button-text {
-	color: var(--main-color);
 }
 
 .stats {

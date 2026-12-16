@@ -26,6 +26,7 @@
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
+	gap: 10px;
 }
 
 @media (width <= 768px) {
@@ -39,6 +40,12 @@
 .news__title {
 	color: var(--main-color);
 	text-align: start;
+}
+
+@media (width <= 882px) and (width > 650px) {
+	.news__title {
+		font-size: 38px;
+	}
 }
 
 .news__activities {
@@ -95,6 +102,18 @@
 	width: 349px;
 	height: 46px;
 	background: var(--main-color);
+	transition:
+		background-color var(--transition-time),
+		color var(--transition-time),
+		border var(--transition-time);
+}
+
+@media (any-hover: hover) {
+	.news__button:hover {
+		background-color: var(--accent-color);
+		color: var(--main-color);
+		border: 2px solid var(--main-color);
+	}
 }
 
 @media (width <= 768px) {

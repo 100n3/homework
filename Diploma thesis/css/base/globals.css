@@ -230,12 +230,6 @@ button:focus-visible {
 	}
 }
 
-@media (any-hover: hover) {
-	.button:hover .button__text {
-		font-size: 17px;
-	}
-}
-
 .visually-hidden {
 	position: absolute;
 	width: 1px;

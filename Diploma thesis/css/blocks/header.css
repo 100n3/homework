@@ -31,6 +31,13 @@
 	text-decoration: underline;
 	text-decoration-skip-ink: none;
 	color: var(--main-color);
+	transition: opacity var(--transition-time) ease;
+}
+
+@media (any-hover: hover) {
+	.promo__link:hover {
+		opacity: 0.65;
+	}
 }
 
 .promo__cross {
@@ -43,6 +50,13 @@
 	align-items: center;
 	justify-content: center;
 	cursor: pointer;
+	transition: opacity var(--transition-time) ease;
+}
+
+@media (any-hover: hover) {
+	.promo__cross:hover {
+		opacity: 0.65;
+	}
 }
 
 .header__container {
@@ -101,9 +115,31 @@
 }
 
 .header__list-link {
+	position: relative;
 	/* font-size 14 px потому что шрифт Montserrat больше сам по себе, сравнивал размеры с макетом */
 	font-size: 14px;
 	color: var(--accent-color);
+	text-decoration: none;
+	padding-bottom: 4px;
+}
+
+@media (any-hover: hover) {
+	.header__list-link::after {
+		content: "";
+		position: absolute;
+		left: 0;
+		bottom: 0;
+		width: 100%;
+		height: 2px;
+		background-color: var(--accent-color);
+		transform: scaleX(0);
+		transform-origin: center;
+		transition: transform var(--transition-time) ease;
+	}
+}
+
+.header__list-link:hover::after {
+	transform: scaleX(1);
 }
 
 .header__list-link-arrow {
@@ -149,8 +185,7 @@
 
 @media (width <= 768px) {
 	.header__search-input {
-		/* min-width 576px, max-width 768px */
-		width: clamp(212px, -33.625rem + 130.21vw, 462px);
+		width: 100%;
 	}
 }
 
@@ -187,3 +222,23 @@
 	}
 }
 /* 850px */
+
+.header__button-cart,
+.header__button-account {
+	transition:
+		transform var(--transition-time) ease,
+		opacity var(--transition-time) ease;
+}
+
+@media (any-hover: hover) {
+	.header__button-cart:hover,
+	.header__button-account:hover {
+		transform: scale(1.12);
+		opacity: 0.65;
+	}
+}
+
+.header__button-cart:active,
+.header__button-account:active {
+	transform: scale(0.95);
+}

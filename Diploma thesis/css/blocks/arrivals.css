@@ -59,6 +59,18 @@
 
 .arrivals__button {
 	margin: 36px 0 64px;
+	transition:
+		background-color var(--transition-time),
+		color var(--transition-time),
+		border var(--transition-time);
+}
+
+@media (any-hover: hover) {
+	.arrivals__button:hover {
+		background-color: var(--accent-color);
+		color: var(--main-color);
+		border: 1px solid var(--accent-color);
+	}
 }
 
 @media (width <= 650px) {
