@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html class="page" lang="ru">
 	<head>
 		<meta charset="UTF-8" />
@@ -6,7 +6,7 @@
 		<link rel="stylesheet" href="./css/index.css" />
 		<link
 			rel="stylesheet"
-			href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
 		/>
 		<link
 			rel="shortcut icon"
@@ -14,7 +14,7 @@
 			type="image/x-icon"
 		/>
 		<script
-			src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
+			src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
 			defer
 		></script>
 		<script src="./js/fslightbox.js" type="module"></script>
@@ -24,7 +24,7 @@
 	<body class="page__body">
 		<header class="header">
 			<div class="container header__container">
-				<a class="logo header__logo" href="/">
+				<a class="logo header__logo" href="#">
 					<img
 						class="logo__img"
 						src="./icons/logo-icon.svg"
@@ -89,11 +89,11 @@
 							<svg width="24" height="24">
 								<use
 									class="burger__icon-menu"
-									href="./icons/sprite.svg#menu-burger"
+									href="./icons/sprite.svg#burger"
 								></use>
 								<use
 									class="burger__icon-cross"
-									href="./icons/sprite.svg#menu-cross"
+									href="./icons/sprite.svg#cross"
 								></use>
 							</svg>
 						</button>
@@ -107,7 +107,7 @@
 					<header class="hero__header">
 						<ul class="hero__benefits-list">
 							<li class="hero__benefits-item">стиль</li>
-							<li class="hero__benefits-item">cкорость</li>
+							<li class="hero__benefits-item">скорость</li>
 						</ul>
 						<h1 class="hero__title">
 							Nike <span class="hero__title-accent">air</span> mag
@@ -120,7 +120,7 @@
 							src="./images/nike-air-mag-1.png"
 							width="846"
 							height="713"
-							alt="Белый кроссовок Nike Air Mag расположенный по центру над светящем обруче"
+							alt="Кроссовок Nike Air Mag с желтым кольцом под подошвой"
 						/>
 					</picture>
 					<footer class="hero__footer">
@@ -178,8 +178,11 @@
 								class="product__slider-button product__slider-button--prev"
 								aria-label="Предыдущий слайд"
 							>
-								<svg class="product__slider-button-icon" width="40" height="40">
-									<use href="./icons/main-sprite.svg#double-arrow"></use>
+								<svg width="40" height="40">
+									<use
+										class="product__slider-button-icon"
+										href="./icons/main-sprite.svg#double-arrow"
+									></use>
 								</svg>
 							</button>
 							<div class="swiper product__slider">
@@ -191,7 +194,6 @@
 													srcset="
 														./images/product-slides/nike-air-mag-slide-1.webp
 													"
-													type="image/webp"
 												/>
 												<img
 													src="./images/product-slides/nike-air-mag-slide-1.png"
@@ -210,7 +212,6 @@
 													srcset="
 														./images/product-slides/nike-air-mag-slide-2.webp
 													"
-													type="image/webp"
 												/>
 												<img
 													src="./images/product-slides/nike-air-mag-slide-2.png"
@@ -229,7 +230,6 @@
 													srcset="
 														./images/product-slides/nike-air-mag-slide-3.webp
 													"
-													type="image/webp"
 												/>
 												<img
 													src="./images/product-slides/nike-air-mag-slide-3.png"
@@ -247,15 +247,18 @@
 								class="product__slider-button product__slider-button--next"
 								aria-label="Следующий слайд"
 							>
-								<svg class="product__slider-button-icon" width="40" height="40">
-									<use href="./icons/main-sprite.svg#double-arrow"></use>
+								<svg width="40" height="40">
+									<use
+										class="product__slider-button-icon"
+										href="./icons/main-sprite.svg#double-arrow"
+									></use>
 								</svg>
 							</button>
 						</div>
 						<h3 class="product__title title-sm">
 							Кроссовки
-							<strong class="product__title-accent">Nike Air Mag Back</strong>
-							To Future
+							<strong class="product__title-accent">Air Mag Back</strong> To
+							Future
 						</h3>
 						<p class="product__description text-light">
 							Nike Air Mag — это кусочек киноистории и технологического
@@ -320,7 +323,13 @@
 									</button>
 								</div>
 								<div class="product__buy-wrapper">
-									<button class="product__buy-button">Купить в 1 клик</button>
+									<button
+										class="product__buy-button"
+										data-modal-button="buy"
+										data-modal-speed="300"
+									>
+										Купить в 1 клик
+									</button>
 									<button
 										class="product__cart-button"
 										aria-label="Добавить в корзину"
@@ -347,9 +356,9 @@
 									<button class="product__sizes-button" disabled>46</button>
 									<button class="product__sizes-button" disabled>47</button>
 								</div>
-								<a class="product__sizes-order-link" href="#"
-									>Заказать размер</a
-								>
+								<a class="product__sizes-order-link" href="#">
+									Заказать размер
+								</a>
 							</section>
 						</div>
 					</section>
@@ -372,7 +381,7 @@
 								width="1240"
 								height="600"
 								loading="lazy"
-								alt="Кроссовки Nike Air Mag лежат на желтой коробке"
+								alt="Кроссовки Nike Air Mag лежат на жёлтой коробке"
 							/>
 						</picture>
 						<a
@@ -398,7 +407,7 @@
 							<h3 class="characteristics__card-title title-xs">
 								Футуристический дизайн
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Nike Air Mag выделяются своим уникальным и оригинальным
 								дизайном, который сразу же привлекает внимание. Эта модель
 								создана для тех, кто ценит стиль, вдохновленный наукой и
@@ -412,7 +421,7 @@
 							<h3 class="characteristics__card-title title-xs">
 								Автоматическая шнуровка
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Инновационная система автоматической шнуровки обеспечивает
 								идеальную фиксацию обуви на ноге без необходимости вручную
 								завязывать шнурки, что значительно повышает комфорт
@@ -425,7 +434,7 @@
 							<h3 class="characteristics__card-title title-xs">
 								Ограниченный выпуск
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Nike Air Mag были выпущены в ограниченном количестве, что делает
 								каждую пару желанным объектом для коллекционеров и любителей
 								уникальных кроссовок
@@ -433,12 +442,12 @@
 						</article>
 						<article class="characteristics__card">
 							<svg class="characteristics__card-icon" width="56" height="56">
-								<use href="./icons/characteristics-sprite.svg#light"></use>
+								<use href="./icons/characteristics-sprite.svg#bulb"></use>
 							</svg>
 							<h3 class="characteristics__card-title title-xs">
 								Встроенная подсветка
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Благодаря светодиодной подсветке, кроссовки выглядят эффектно в
 								темное время суток. Это придает им еще больше оригинальности и
 								уникальности
@@ -446,12 +455,12 @@
 						</article>
 						<article class="characteristics__card">
 							<svg class="characteristics__card-icon" width="56" height="56">
-								<use href="./icons/characteristics-sprite.svg#boot"></use>
+								<use href="./icons/characteristics-sprite.svg#sneakers"></use>
 							</svg>
 							<h3 class="characteristics__card-title title-xs">
 								Комфорт и поддержка
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Модель предлагает высокий уровень комфорта благодаря
 								качественной амортизации и поддержке стопы, что делает их
 								идеальными для длительного ношения
@@ -459,12 +468,12 @@
 						</article>
 						<article class="characteristics__card">
 							<svg class="characteristics__card-icon" width="56" height="56">
-								<use href="./icons/characteristics-sprite.svg#square"></use>
+								<use href="./icons/characteristics-sprite.svg#materials"></use>
 							</svg>
 							<h3 class="characteristics__card-title title-xs">
 								Современные материалы
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Nike Air Mag изготовлены из высококачественных синтетических
 								материалов, которые обеспечивают долговечность, устойчивость к
 								износу и легкость в уходе
@@ -472,12 +481,12 @@
 						</article>
 						<article class="characteristics__card">
 							<svg class="characteristics__card-icon" width="56" height="56">
-								<use href="./icons/characteristics-sprite.svg#run"></use>
+								<use href="./icons/characteristics-sprite.svg#runner"></use>
 							</svg>
 							<h3 class="characteristics__card-title title-xs">
 								Хорошая сцепляемость
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Подошва кроссовок обладает отличным сцеплением с различными
 								поверхностями, что обеспечивает надежность при ходьбе и беге
 							</p>
@@ -489,7 +498,7 @@
 							<h3 class="characteristics__card-title title-xs">
 								Культовый статус
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Nike Air Mag стали культовыми благодаря своему появлению в кино
 								"Назад в будущее 2", что подчеркивает их историческую и
 								культурную значимость
@@ -497,12 +506,12 @@
 						</article>
 						<article class="characteristics__card">
 							<svg class="characteristics__card-icon" width="56" height="56">
-								<use href="./icons/characteristics-sprite.svg#star"></use>
+								<use href="./icons/characteristics-sprite.svg#firework"></use>
 							</svg>
 							<h3 class="characteristics__card-title title-xs">
 								Яркое дополнение к любому образу
 							</h3>
-							<p class="characteristics-card-desc">
+							<p class="characteristics__card-description">
 								Кроссовки легко вписываются в различные стили одежды, позволяя
 								создавать уникальные образы. Они могут дополнить как спортивный,
 								так и повседневный стиль
@@ -540,7 +549,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-1.png"
 										width="190"
-										height="43"
+										height="143"
 										loading="lazy"
 										alt="Кроссовки Nike Air Yeezy 2 “Red October”"
 									/>
@@ -569,7 +578,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-2.png"
 										width="190"
-										height="43"
+										height="120"
 										loading="lazy"
 										alt="Кроссовки Wings x Air Jordan 1"
 									/>
@@ -598,7 +607,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-3.png"
 										width="190"
-										height="43"
+										height="88"
 										loading="lazy"
 										alt="Кроссовки Nike Dunk SB Low Yellow Lobster"
 									/>
@@ -627,7 +636,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-4.png"
 										width="190"
-										height="43"
+										height="136"
 										loading="lazy"
 										alt="Кроссовки DJ Khaled x Air Jordan 3 “Grateful”"
 									/>
@@ -656,7 +665,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-5.png"
 										width="190"
-										height="43"
+										height="94"
 										loading="lazy"
 										alt="Кроссовки Nike SB Dunk Low Freddy Krueger"
 									/>
@@ -685,7 +694,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-6.png"
 										width="190"
-										height="43"
+										height="97"
 										loading="lazy"
 										alt="Кроссовки Air Jordan 10 x OVO"
 									/>
@@ -714,7 +723,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-7.png"
 										width="190"
-										height="43"
+										height="111"
 										loading="lazy"
 										alt="Кроссовки Air Jordan 12 Flu-Game"
 									/>
@@ -743,7 +752,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-8.png"
 										width="190"
-										height="43"
+										height="101"
 										loading="lazy"
 										alt="Кроссовки Air Jordan 1 “Shattered Backboard” 1985"
 									/>
@@ -772,7 +781,7 @@
 										class="top-models__product-img"
 										src="./images/top-models/top-model-9.png"
 										width="190"
-										height="43"
+										height="147"
 										loading="lazy"
 										alt="Кроссовки Kanye West Nike Air Yeezy 1 “Prototype”"
 									/>
@@ -783,5 +792,82 @@
 				</div>
 			</section>
 		</main>
+		<footer class="footer">
+			<div class="container footer__container">
+				<a class="logo footer__logo" href="#">
+					<img
+						class="logo__img"
+						src="./icons/logo-icon.svg"
+						width="50"
+						height="20"
+						alt="Логотип Nike"
+					/>
+				</a>
+				<nav class="menu footer__menu" aria-label="Главное меню">
+					<ul class="menu__list">
+						<li class="menu__item">
+							<a class="menu__link" href="#air-mag" lang="en">Air Mag</a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href="#sizes">Размеры</a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href="#characteristics">Характеристики</a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href="#top-models">Другие ТОП модели</a>
+						</li>
+					</ul>
+				</nav>
+				<a class="footer__phone" href="tel:+79292992929">+7 (929) 299-29-29</a>
+			</div>
+		</footer>
+		<div class="modal">
+			<div class="modal__window modal-buy" data-modal-window="buy">
+				<button
+					class="modal__close"
+					aria-label="Закрыть"
+					title="Закрыть"
+					data-modal-close
+				>
+					<svg width="24" height="24">
+						<use href="./icons/sprite.svg#cross"></use>
+					</svg>
+				</button>
+				<div class="modal__content modal-buy__content">
+					<h3 class="modal-buy__title title-sm">Заявка на заказ</h3>
+					<form class="modal-buy__form">
+						<label class="modal-buy__label">
+							<input
+								class="modal-buy__input"
+								type="text"
+								placeholder="Ваше имя"
+								name="name"
+								required
+							/>
+						</label>
+						<label class="modal-buy__label">
+							<input
+								class="modal-buy__input"
+								type="tel"
+								placeholder="Номер телефона"
+								name="phone"
+								required
+							/>
+						</label>
+						<label class="modal-buy__label">
+							<input
+								class="modal-buy__input"
+								type="email"
+								placeholder="E-mail"
+								name="email"
+								required
+							/>
+						</label>
+						<button class="modal-buy__submit">Отправить</button>
+					</form>
+				</div>
+			</div>
+		</div>
 	</body>
 </html>
