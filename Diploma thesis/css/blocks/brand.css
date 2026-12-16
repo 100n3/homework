@@ -2,19 +2,29 @@
 	background-color: var(--accent-color);
 	width: auto;
 	height: 122px;
+	display: -webkit-box;
+	display: -ms-flexbox;
 	display: flex;
 }
 
 @media (width <= 1200px) {
 	.brand__container {
 		height: 146px;
+		-webkit-box-pack: center;
+		-ms-flex-pack: center;
 		justify-content: center;
 	}
 }
 
 .brand__list {
+	display: -webkit-box;
+	display: -ms-flexbox;
 	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
 	align-items: center;
+	-webkit-box-pack: justify;
+	-ms-flex-pack: justify;
 	justify-content: space-between;
 	gap: 106px;
 	margin: 0 auto;
@@ -29,7 +39,10 @@
 @media (width <= 1200px) {
 	.brand__list {
 		margin: 40px 16px;
+		-webkit-box-pack: center;
+		-ms-flex-pack: center;
 		justify-content: center;
+		-ms-flex-wrap: wrap;
 		flex-wrap: wrap;
 		/* min-width 390px, max-width 1200px */
 		gap: 20px clamp(26px, 6.67vw, 80px);

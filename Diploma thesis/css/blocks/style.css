@@ -28,7 +28,10 @@
 }
 
 .style__list {
+	display: -ms-grid;
 	display: grid;
+	-ms-grid-columns: 1fr 20px 1fr 20px 1fr 20px 1fr 20px 1fr 20px 1fr 20px 1fr
+		20px 1fr 20px 1fr 20px 1fr 20px 1fr 20px 1fr;
 	grid-template-columns: repeat(12, 1fr);
 	gap: 20px;
 	padding: 64px 64px 76px;
@@ -44,6 +47,7 @@
 
 @media (width <= 768px) {
 	.style__list {
+		-ms-grid-columns: 1fr;
 		grid-template-columns: 1fr;
 	}
 }
@@ -62,11 +66,13 @@
 
 .style__item:nth-child(1),
 .style__item:nth-child(4) {
+	-ms-grid-column-span: 5;
 	grid-column: span 5;
 }
 
 .style__item:nth-child(2),
 .style__item:nth-child(3) {
+	-ms-grid-column-span: 7;
 	grid-column: span 7;
 }
 
@@ -114,29 +120,41 @@
 	z-index: var(--layer-1);
 	width: 100%;
 	height: 100%;
+	-o-object-fit: cover;
 	object-fit: cover;
+	-o-object-position: right center;
 	object-position: right center;
+	-webkit-transition: -webkit-transform var(--transition-time) ease;
+	transition: -webkit-transform var(--transition-time) ease;
 	transition: transform var(--transition-time) ease;
+	transition:
+		transform var(--transition-time) ease,
+		-webkit-transform var(--transition-time) ease;
 }
 
 @media (width <= 992px) {
 	.style__card {
+		-o-object-position: 60% center;
 		object-position: 60% center;
 	}
 }
 
 @media (width <= 768px) {
 	.style__card {
+		-webkit-filter: blur(2px);
 		filter: blur(2px);
 	}
 }
 
 @media (width <= 440px) {
 	.style__card {
+		-webkit-filter: blur(4px);
 		filter: blur(4px);
 	}
 }
 
 .style__item-link:hover .style__card {
+	-webkit-transform: scale(1.03);
+	-ms-transform: scale(1.03);
 	transform: scale(1.03);
 }

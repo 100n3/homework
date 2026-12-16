@@ -38,7 +38,11 @@ button:focus-visible {
 
 .rating {
 	position: relative;
+	display: -webkit-box;
+	display: -ms-flexbox;
 	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
 	align-items: center;
 	gap: 13px;
 	margin-block: 8px;
@@ -53,7 +57,11 @@ button:focus-visible {
 }
 
 .rating__stars {
+	display: -webkit-box;
+	display: -ms-flexbox;
 	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
 	align-items: center;
 	gap: 5px;
 }
@@ -107,11 +115,18 @@ button:focus-visible {
 	display: block;
 	width: 100%;
 	height: 100%;
+	-o-object-fit: cover;
 	object-fit: cover;
+	-webkit-transition: -webkit-transform var(--transition-time) ease;
+	transition: -webkit-transform var(--transition-time) ease;
 	transition: transform var(--transition-time) ease;
+	transition:
+		transform var(--transition-time) ease,
+		-webkit-transform var(--transition-time) ease;
 }
 
 .card:hover .card__img {
+	-webkit-transform: scale(1.05) translateZ(0);
 	transform: scale(1.05) translateZ(0);
 }
 
@@ -131,6 +146,8 @@ button:focus-visible {
 }
 
 .card__price-cont {
+	display: -webkit-box;
+	display: -ms-flexbox;
 	display: flex;
 	gap: 10px;
 }
@@ -192,8 +209,14 @@ button:focus-visible {
 }
 
 .button {
+	display: -webkit-inline-box;
+	display: -ms-inline-flexbox;
 	display: inline-flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
 	align-items: center;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
 	justify-content: center;
 	border: 1px solid rgba(0, 0, 0, 0.1);
 	border-radius: 62px;
@@ -219,6 +242,9 @@ button:focus-visible {
 	font-family: var(--font-family);
 	font-weight: 500;
 	font-size: 16px;
+	-webkit-transition:
+		font-size var(--transition-time) ease,
+		color var(--transition-time) ease;
 	transition:
 		font-size var(--transition-time) ease,
 		color var(--transition-time) ease;
